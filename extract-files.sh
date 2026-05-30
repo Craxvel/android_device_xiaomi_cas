@@ -48,4 +48,4 @@ export DEVICE_COMMON=sm8250-common
 export VENDOR=xiaomi
 export VENDOR_COMMON=${VENDOR}
 
-"./../../${VENDOR_COMMON}/${DEVICE_COMMON}/extract-files.sh" "$@"
+"../${DEVICE_COMMON}/extract-files.py" "$@"

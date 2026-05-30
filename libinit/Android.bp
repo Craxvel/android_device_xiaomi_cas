@@ -7,7 +7,12 @@
 cc_library_static {
     name: "init_xiaomi_cas",
     srcs: ["init_xiaomi_cas.cpp"],
-    whole_static_libs: ["//device/xiaomi/sm8250-common:libinit_xiaomi_kona"],
-    include_dirs: ["system/core/init"],
+    whole_static_libs: ["//device/xiaomi/sm8250-common:init_xiaomi_kona"],
+  include_dirs: [
+    "system/core/init",
+    "device/xiaomi/sm8250-common/libinit/include",
+    "device/xiaomi/sm8250-common/libinit/libvariant_headers/include",
+],
     recovery_available: true,
 }
+

@@ -9,7 +9,7 @@
 
 #include "vendor_init.h"
 
-static const variant_info_t cas_info = {
+static const variant_info cas_info = {
     .hwc_value = "",
     .sku_value = "",
 
