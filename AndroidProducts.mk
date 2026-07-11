@@ -5,4 +5,5 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_cas.mk
+    $(LOCAL_DIR)/lineage_cas.mk \
+    $(LOCAL_DIR)/overdrivez_cas.mk
